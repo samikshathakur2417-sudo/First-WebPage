@@ -1,0 +1,121 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html,body {
+    height: 100%;
+    width: 100%;
+    font-family: Arial, sans-serif; /* Example font */
+}
+#main {
+    height :100%;
+    width: 100%;
+    background-color: rgb(21, 22, 22);
+    
+}
+.nav{
+    height: 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2%;
+    
+    font-size: 27px; 
+    font-family:Arial, Helvetica, sans-serif
+}
+ .nav a{
+    text-decoration: none;
+    color: white;   
+ }
+#nav-left,#nav-center,#nav-right{
+    display: flex;
+    gap: 35px;
+}
+#nav-center a{
+    font-weight: bold;
+    font-size: 30px;
+}
+#middle h1{
+    font-size: 270px ;
+    font-weight: 100;
+    margin: 35px;
+    margin-left: 200px;
+}
+#product h3{
+    font-size: 30px;
+    font-weight: 100;
+    align-items: center;
+    margin-top: 3%;
+    padding-left: 50px;
+    
+}
+#product p{
+width: 300px;
+padding: 10px;
+padding-left:50px ;
+
+}
+#material h3{
+    font-size: 28px;
+    font-weight: 200;
+    align-items: center;
+    margin-top: 20px;
+    padding-left: 50px;
+
+}
+#material p{
+    font-size: 15px;
+    font-weight:200;
+    align-items: center;
+    padding-left:50px;
+    margin-top: 10px;
+
+}
+#bottom{
+    display: flex;
+    justify-content:space-between;
+    padding: 5px;
+
+}
+#bottom a{
+    font-size: 28px;
+    font-weight: 100;
+    margin-left: 40px;
+    text-decoration: none;
+    color: white;
+    padding-left: 5px;
+    margin-top: 2%;
+    
+}
+#first{
+    height:220px ;
+    width:140px;
+    background-image: url(./image.png.jpg);
+    background-position: center;
+
+    background-size: cover;
+    margin-top: -310px;
+    margin-left: 700PX;
+}
+#second{
+    height:220px ;
+    width:140px;
+    background-image: url(./image.png2.jpg);
+    background-position: center;
+    
+    background-size: cover;
+    margin-top: -270px;
+    margin-left: 820PX;
+}
+#third{
+    height:220px ;
+    width:140px;
+    background-image: url(./image.png1.jpg);
+    background-position: center;
+    
+    background-size: cover;
+    margin-top: -190px;
+    margin-left: 940PX;
+}
